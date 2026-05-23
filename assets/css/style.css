@@ -1,12 +1,12 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap');
 
 :root {
     /* Colors */
     --bg: #FFFFFF;
     --text: #1A1A1A;
     --primary: #1A1A1A;
-    --accent: #B8973A;
-    --surface: #F5EFE0;
+    --accent: #D4AF37;
+    --surface: #F4F5F7;
     --border: rgba(26, 26, 26, 0.1);
     --footer-bg: #0A0A0A;
     --white: #FFFFFF;
@@ -17,7 +17,7 @@
     
     /* Typography */
     --font-heading: 'Playfair Display', serif;
-    --font-body: 'Cormorant Garamond', serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
     
     /* Effects */
     --radius: 4px;
@@ -29,7 +29,7 @@
     --bg: #000000;
     --text: #F5EFE0;
     --primary: #F5EFE0;
-    --accent: #B8973A;
+    --accent: #D4AF37;
     --surface: #111111;
     --border: rgba(245, 239, 224, 0.1);
     --footer-bg: #000000;
@@ -40,6 +40,10 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+input, select, textarea {
+    font-family: inherit;
 }
 
 html {
@@ -91,7 +95,7 @@ button, .btn {
     cursor: pointer;
     border: none;
     outline: none;
-    font-family: var(--font-heading);
+    font-family: var(--font-body);
     padding: 12px 32px;
     border-radius: var(--radius);
     transition: var(--transition);
@@ -160,7 +164,7 @@ button, .btn {
     align-items: center;
     background: none;
     border: none;
-    font-family: var(--font-heading);
+    font-family: var(--font-body);
     font-size: 18px;
     font-weight: 600;
     color: var(--text);
@@ -276,8 +280,8 @@ button, .btn {
 }
 
 .nav-link {
-    font-family: var(--font-heading);
-    font-weight: 400;
+    font-family: var(--font-body);
+    font-weight: 500;
     font-size: 15px;
     text-transform: uppercase;
     letter-spacing: 1px;
@@ -402,7 +406,7 @@ button, .btn {
 .drawer-link {
     font-size: 18px;
     text-transform: uppercase;
-    font-family: var(--font-heading);
+    font-family: var(--font-body);
     transition: var(--transition);
 }
 
@@ -609,12 +613,13 @@ footer {
 
 .footer-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: 1.3fr 0.7fr 1.1fr 0.9fr;
     gap: 40px;
 }
 
 .footer-col h4 {
     text-align: left;
+    margin-top: 10px;
     margin-bottom: 25px;
     color: var(--accent);
 }
@@ -822,7 +827,7 @@ footer {
     background: var(--bg);
     color: var(--text);
     font-weight: 700;
-    font-family: var(--font-heading);
+    font-family: var(--font-body);
     transition: var(--transition);
 }
 
@@ -854,7 +859,7 @@ footer {
     align-items: center;
     justify-content: space-between;
     cursor: pointer;
-    font-family: var(--font-heading);
+    font-family: var(--font-body);
     font-weight: 700;
     font-size: 20px;
     transition: var(--transition);

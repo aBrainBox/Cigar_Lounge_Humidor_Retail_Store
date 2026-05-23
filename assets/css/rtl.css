@@ -17,6 +17,13 @@
     text-align: right;
 }
 
+[dir="rtl"] footer p,
+[dir="rtl"] .footer-col p,
+[dir="rtl"] .footer-links a,
+[dir="rtl"] .footer-links li {
+    text-align: right !important;
+}
+
 [dir="rtl"] .nav-actions {
     flex-direction: row-reverse;
 }
